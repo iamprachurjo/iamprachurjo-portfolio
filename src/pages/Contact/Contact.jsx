@@ -112,7 +112,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <h3 className="font-semibold">Email</h3>
-                    <p className="text-gray-400">prachurjobarmon2008.@gmail.com</p>
+                    <p className="text-gray-400">prachurjo.ai.@gmail.com</p>
                   </div>
                 </div>
 
